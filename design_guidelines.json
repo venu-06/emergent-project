@@ -1,0 +1,152 @@
+{
+  "identity": {
+    "name": "E1",
+    "archetype": "The Performance Pro",
+    "vibe": "Tactical, High-Contrast, Proactive, Time-Critical",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First (Urgency & Focus)",
+      "Content is King (Data & Time)",
+      "Zoom In (Focus on the current phase)",
+      "Negative Space (Breathing room for decision making)"
+    ]
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "heading_font": "Barlow Condensed",
+    "mono_font": "JetBrains Mono",
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "headings": "Barlow Condensed, Weight 700/900, Tracking-tight, Uppercase for labels",
+      "body": "Manrope, Weight 400/500, Relaxed leading",
+      "code": "JetBrains Mono, Weight 400, for AI logs, time stamps, and technical data"
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;700&display=swap"
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "popover": "#18181b",
+      "popover_foreground": "#fafafa",
+      "primary": "#fafafa",
+      "primary_foreground": "#18181b",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent_foreground": "#fafafa",
+      "destructive": "#7f1d1d",
+      "destructive_foreground": "#fafafa",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#d4d4d8",
+      "chart_1": "#3b82f6",
+      "chart_2": "#f59e0b",
+      "chart_3": "#10b981",
+      "chart_4": "#8b5cf6",
+      "chart_5": "#ec4899"
+    },
+    "semantic": {
+      "time_critical": "#ef4444",
+      "time_warning": "#f59e0b",
+      "ai_active": "#3b82f6",
+      "success": "#10b981",
+      "focus_ring": "#3b82f6"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at center, rgba(59, 130, 246, 0.15) 0%, rgba(9, 9, 11, 0) 70%)",
+      "timer_active": "linear-gradient(90deg, #f59e0b 0%, #ef4444 100%)"
+    }
+  },
+  "layout": {
+    "spacing_scale": [
+      "p-1", "p-2", "p-4", "p-6", "p-8", "p-12", "p-16", "p-24", "p-32"
+    ],
+    "container_padding": "p-6 md:p-8 lg:p-12",
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "detail_view": "grid grid-cols-1 lg:grid-cols-12 gap-8"
+    },
+    "bento_rules": {
+      "hero_card": "col-span-full md:col-span-2 lg:col-span-2 row-span-2",
+      "stat_card": "col-span-1 row-span-1",
+      "list_card": "col-span-1 md:col-span-2 row-span-2"
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "sharp or pill",
+      "radius": "rounded-md",
+      "hover": "transform -translate-y-0.5 transition-transform duration-200"
+    },
+    "cards": {
+      "style": "flat, border-border, no shadow in dark mode, subtle glow on hover",
+      "radius": "rounded-lg",
+      "border": "border border-white/10"
+    },
+    "inputs": {
+      "style": "flat, bg-secondary/50, border-transparent focus:border-primary",
+      "radius": "rounded-md"
+    },
+    "modals": {
+      "backdrop": "backdrop-blur-md bg-black/60",
+      "animation": "scale-in-95 fade-in-0 zoom-in-95 duration-200"
+    }
+  },
+  "images": {
+    "login_hero": {
+      "url": "https://images.pexels.com/photos/34281360/pexels-photo-34281360.jpeg",
+      "alt": "Abstract dark futuristic flow",
+      "usage": "Right side of login screen, full height, overlaid with 'Time is Ticking' text"
+    },
+    "empty_state": {
+      "url": "https://images.pexels.com/photos/4974907/pexels-photo-4974907.jpeg",
+      "alt": "Dark minimalist workspace",
+      "usage": "Dashboard empty state or 'Create Project' background"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": { "type": "spring", "stiffness": 300, "damping": 30 },
+      "slow": { "duration": 0.5, "ease": "easeInOut" }
+    },
+    "animations": {
+      "fade_in": { "initial": { "opacity": 0 }, "animate": { "opacity": 1 } },
+      "slide_up": { "initial": { "y": 20, "opacity": 0 }, "animate": { "y": 0, "opacity": 1 } },
+      "slide_in_right": { "initial": { "x": "100%" }, "animate": { "x": 0 } }
+    }
+  },
+  "universal_guidelines": {
+    "anti_slop": [
+      "Do not use generic gradients.",
+      "Do not use 'Inter' for headings.",
+      "Do not center everything.",
+      "Use noise/grain textures to add depth.",
+      "Ensure high contrast for text (APCA standards)."
+    ],
+    "accessibility": [
+      "All interactive elements must have data-testid attributes.",
+      "Focus states must be clearly visible (ring-2 ring-primary).",
+      "Respect prefers-reduced-motion."
+    ],
+    "code_style": [
+      "Use shadcn components from /components/ui but customize them.",
+      "Use lucide-react for icons.",
+      "Use sonner for toasts.",
+      "Use recharts for data visualization."
+    ]
+  },
+  "instructions_to_main_agent": "You are building a high-performance, dark-mode dashboard. Focus on the 'Time' aspect. Use the 'Barlow Condensed' font for all numbers and headings to give it a tactical feel. The dashboard should feel like a cockpit. When the AI gives feedback or time is up, use the 'accent' colors (Amber/Red) to create urgency. The 'Completed Projects' section should feel like a trophy room - use the 'success' color (Emerald) subtly. Implement the 'Proactive' nature by using toasts (Sonner) and subtle animations that draw attention to the timeline."
+}
